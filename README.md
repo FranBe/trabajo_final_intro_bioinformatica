@@ -53,7 +53,7 @@ Se muestran algunas imágenes resultantes a modo de ejemplo
 ### QUAST
 
 
-[QUAST](results/quast/report.html)
+[QUAST](results/quast/report.pdf)
 
 ### Busco
 
