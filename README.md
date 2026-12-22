@@ -50,7 +50,10 @@ A nivel de archivos, se pueden consultar los resultados más interesantes desde 
 Se muestran algunas imágenes resultantes a modo de ejemplo
 
 
+### QUAST
 
+
+[QUAST](results/quast/report.html)
 
 ### Busco
 
