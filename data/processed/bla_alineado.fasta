@@ -1,0 +1,248 @@
+>tr|A0A4Y5UM03|A0A4Y5UM03_PSEAI Beta-lactamase OS=Pseudomonas aeruginosa OX=287 GN=blaIMP PE=3 SV=1
+M-------------SKLFVFFMFLFC-------SI----TAAGE-------SLPDLKIEK
+LDEGVYVHTSFEEVNGWGVVPKHGLVVLVNTDAYLIDTPFTAKDTENLVNWFV-ERG---
+-----------------------------YKIKGSISSHFHSDSTGGIEWL------NSQ
+SIPTYASELTNELLKKDGK-VQAKNSF----SGVSY---WLVKKKIEVF--YPGPGHAPD
+N-------------------------------------------------VVVWLPENRV
+LFGGCFVKPYG---LGNLGDANLEAWPKSAKLLMSKYSKAKLVVPSHSDIGDS-------
+-----SLLKLTWEQTVKGFNERKKSTTAH------------------------
+>tr|G8IQH3|G8IQH3_PSEAI beta-lactamase (Fragment) OS=Pseudomonas aeruginosa OX=287 PE=3 SV=1
+----------------------------------LAFSVDSSGEYPTVSEIPVGEVRLYQ
+IADGVWSHIATQSFDG-AVYPSNGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RAA
+GVATYASPSTRRLAEVEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSASV
+LYGGCAIYELSRTSAGNVADADLAEWPTSIERIQQHYPEAQFVIPGHGLPGGL-------
+-----DLLKHTTNVVKAHTNR--------------------------------
+>tr|A0A1J4MFL7|A0A1J4MFL7_9CRYT Metallobetalactamase OS=Cryptosporidium ubiquitum OX=857276 GN=cubi_01592 PE=4 SV=1
+---------------------MKLPC-------GILFVGTGVSS-------SVPLL----
+-------HHALNSKN------YKCLCSYVGKKESPFDMIKNTRNNVSILVRIPNKQEKDN
+GDDDCYNVLIDLGKSFREAAISVFPSYNISRIDSVILTHFHDDAVGGFNSILYFQQKKES
+LVPIYMNAETLNFINIRHNKIINNHAFE---DNLISSKDFKRRYELNVFDIYNGKTEKCL
+NSNDLSNILNNFNRESNLNSNKEFKNIEFSINNIKVTAFPMNHGHCICMGYCFHFEEQNI
+IYISDYTFPML---NVSIEFLNSIKGRKKSTLILDSISYNK-ISNAHANISQSLEFIKEF
+SPEYVYFIGMTCSVEHNETNKMLHNELINLKSEGKCINTISIELAYDGLFLPI
+>tr|A0A1Q1NA20|A0A1Q1NA20_PSEAI Metallo beta lactamase (Fragment) OS=Pseudomonas aeruginosa OX=287 PE=4 SV=1
+-------------------TLMLSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVIDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNF-----------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|A0A510JA98|A0A510JA98_KLEPN Metallo-beta lactamase OS=Klebsiella pneumoniae OX=573 GN=NDM-5 PE=4 SV=1
+------------------------------------------------------------
+------------------------------------------------------------
+--------------------------------------------MGGMDAL------HAA
+GIATYANALSNQLAPQEGL-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFPKASMIV----------------
+-----------------------------------------------------
+>tr|A0A5A4U9A8|A0A5A4U9A8_KLEPN New Delhi metallo-beta-lactamase NDM-5 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-5 PE=4 SV=1
+------------------------------------------------------------
+------QHTSYLDMPGFGAVASNGLIVRDGGRVLLVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGL-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFPKASMIV----------------
+-----------------------------------------------------
+>tr|A0A9D5DIB1|A0A9D5DIB1_9CRYT PhnP like hydrolase of the metallobetalactamase fold OS=Cryptosporidium canis OX=195482 GN=OJ253_2015 PE=4 SV=1
+---------------------MNLQC-------GILFVGTGVSS-------SVPIL----
+-------HHAFNSEN------YKCICSYVGRKEIPFDVAKNTRNNVSILVRIPGEKGTNH
+G--DCYNVLVDVGKTFREAALSVFTSYNIYRIDSVILTHFHDDAVGGFNSILSFQQKEAS
+LVPIYLNVETLEIVNKRHSKMISRYALD---DGLSDSGDYSRRYELNVFDIYNGKIEQCS
+NSKDLSNILGNFNRESMPSPNTSFRNIEYYINNVKITAFPMNHGHCICMGYCFHFEDHNV
+IYISDYTFPML---SSSIEFFNSIKGTKKSTLILDSISYDG-ISNAHANISQSLEFIQDF
+SPEYVYFIGMTCTIEHKKTNERLKNELINLKKEGKCINTISMELAYDGLFLPI
+>tr|A0ABQ8PBL1|A0ABQ8PBL1_9CRYT PhnP like hydrolase of the metallobetalactamase fold OS=Cryptosporidium canis OX=195482 GN=OJ252_212 PE=4 SV=1
+---------------------MNLQC-------GILFVGTGVSS-------SVPIL----
+-------NHAFNSEN------YKCICSCVGRKEISSDVAKNIRNNVSILVRIPGEKGTNH
+G--DCYNVLVDVGKTFREAALSVFPSYNISRIDSVILTHFHDDAVGGFSSILSFQQKEAS
+LVPIYLNVETLEIVNKRHSRMISRYALD---DGLSDSGDYSRRYELNVLDIYNGKIEQCS
+NSKDLSNILGNFRRESKSSPNTSFRNIEYYINSVKITAFPMSHGHCICMGYCFHFEDHNV
+IYISDYTFPML---SSSIEFFNSIKGTKRSTLILDSISYDR-ISNAHANISQSLEFIQDF
+SPEYVYFVGMACTVEHKETNERLKNELINLKKEGKCINTISMELAYDGLFLPI
+>tr|E2JDP9|E2JDP9_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+------------------------------------------------------------
+------------------AVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADT-------------------------------------
+-----------------------------------------------------
+>tr|F8U5S8|F8U5S8_KLEPN Metallobetalactamase-1 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-1 PE=4 SV=1
+------------------------------------------------------------
+---------------------SNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGG--------------------------------------------------------
+-----------------------------------------------------
+>tr|F8U5S9|F8U5S9_KLEPN Metallobetalactamase-1 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-1 PE=4 SV=1
+------------------------------------------------------------
+----------------------------DGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKT---------------------------------------------------
+-----------------------------------------------------
+>tr|F8U5T0|F8U5T0_ACIBA Metallobetalactamase VIM (Fragment) OS=Acinetobacter baumannii OX=470 GN=blaVIM PE=3 SV=1
+------------------------------------------------------------
+----------------------HGXIVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RAA
+GVATYASPSTRRLAEVEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSASV
+LYGGCAIYELS-------------------------------------------------
+-----------------------------------------------------
+>tr|F8U5T1|F8U5T1_ACIBA Metallobetalactamase VIM (Fragment) OS=Acinetobacter baumannii OX=470 GN=blaVIM PE=3 SV=1
+------------------------------------------------------------
+-------------------------IVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RKA
+GVATYASPSTRRLAEAEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSANV
+LYGGCAVLALSRT-----------------------------------------------
+-----------------------------------------------------
+>tr|F8U5T2|F8U5T2_ACIBA Metallobetalactamase-VIM (Fragment) OS=Acinetobacter baumannii OX=470 GN=blaVIM PE=3 SV=1
+------------------------------------------------------------
+-----------------------GXXVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RAA
+GVATYASPSTRRLAEVEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSASV
+LYGGCAIYELS-------------------------------------------------
+-----------------------------------------------------
+>tr|F8U5T3|F8U5T3_PSEAI Metallobetalactamase VIM (Fragment) OS=Pseudomonas aeruginosa OX=287 GN=blaVIM PE=3 SV=1
+------------------------------------------------------------
+--------------------PVHGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RAA
+GVATYASPSTRRLAEVEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSASV
+LYGGCAIYELSRT-----------------------------------------------
+-----------------------------------------------------
+>tr|F8U5T4|F8U5T4_PSEAI Metallobetalactamase VIM (Fragment) OS=Pseudomonas aeruginosa OX=287 GN=blaVIM PE=3 SV=1
+------------------------------------------------------------
+---------------------VHGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIG---
+-----------------------------LPVTRAVSTHFHDDRVGGVDVL------RAA
+GVATYASPSTRRLAEVEGN-EIPTHSL----EGLSSSGDAVRFGPVELF--YPGAAHSTD
+N-------------------------------------------------LVVYVPSASV
+LYGGCAIYELSRTSAGNV------------------------------------------
+-----------------------------------------------------
+>tr|G5DBI1|G5DBI1_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+MELPNIMHPVAKLSTALAAALMLSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFP----------------------
+-----------------------------------------------------
+>tr|G5DBI2|G5DBI2_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+MELPNIMHPVAKLSTALAAALMLSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFSPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFPKASMIVM---------------
+-----------------------------------------------------
+>tr|G5DBI6|G5DBI6_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+MELPNIMHPVAKLSTALAAALMLSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFPKASMIVM---------------
+-----------------------------------------------------
+>tr|I1W6I7|I1W6I7_ACIPI Metallobetalactamase NDM-1 (Fragment) OS=Acinetobacter pittii OX=48296 GN=NDM-1 PE=4 SV=1
+------------------------------------------------------------
+------QHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANA----------------------------------------------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|I1W6I8|I1W6I8_ACINO Metallobetalactamase NDM-1 (Fragment) OS=Acinetobacter nosocomialis OX=106654 GN=NDM-1 PE=4 SV=1
+------------------------------------------------------------
+------QHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANA----------------------------------------------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|I6SR62|I6SR62_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+------------------------------------------------------------
+------------------------------------------DQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATA--------------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|I6TLC2|I6TLC2_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+------------------------------------------------------------
+-------------------------------------TAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFG----------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|I6TYD5|I6TYD5_9ENTR Metallobetalactamase NDM-1 (Fragment) OS=Enterobacter ludwigii OX=299767 PE=4 SV=1
+------------------------------------------------------------
+------------------------------------------DQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFG----------------
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|I7C7C4|I7C7C4_KLEPN New Delhi metallobetalactamase-1 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-1 PE=4 SV=1
+------------------------------------------------------------
+-----------------------GLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKT---------------------------------------------------
+-----------------------------------------------------
+>tr|J9SU28|J9SU28_ECOLX New Delhi metallobetalactamase 1 (Fragment) OS=Escherichia coli OX=562 PE=4 SV=1
+------------------------------------------------------------
+--------------------------VRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKT---------------------------------------------------
+-----------------------------------------------------
+>tr|J9T0Q0|J9T0Q0_KLEPN New Delhi metallobetalactamase 1 (Fragment) OS=Klebsiella pneumoniae OX=573 PE=4 SV=1
+------------------------------------------------------------
+------------------AVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPG----
+------------------------------------------------------------
+------------------------------------------------------------
+-----------------------------------------------------
+>tr|L7URD8|L7URD8_KLEPN Metallobetalactamase NDM-1 OS=Klebsiella pneumoniae OX=573 GN=NDM-1 PE=3 SV=1
+MELPNIMHRVAKLSTALAAALMLSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAFPKASMIVMSHSAPDSR-------
+-----AAITHTARMADK--------------------------LR--------
+>tr|M4PS28|M4PS28_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-1 PE=4 SV=1
+----------------------LSGCMPGEIRPTIGQQMETGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAA------------------------
+-----------------------------------------------------
+>tr|Q5CQD8|Q5CQD8_CRYPI PhnP like hydrolase of the metallobetalactamase fold OS=Cryptosporidium parvum (strain Iowa II) OX=353152 GN=cgd4_1130 PE=4 SV=1
+---------------------MKLPC-------GILFVGTGVSS-------SVPLL----
+-------HHALNSEN------YKCLCSYVGKKEGPYDMTKNTRNNVSILVRIPNIKEKEN
+GDDDCYNILIDLGKSFREAAISVFPNYSISKIDSVILTHFHNDAVAGFSSILHFQQKKET
+LVPIYLNAETLDLVNKRHNKIINNYAFE---DNLVNSKDLKRRYELNVFDIYNGKIEKCL
+NSNKLYNILDSFNKESKFKNNKEFKKIEFSINNIKITAFPMNHGNCICMGYCFHFEEQNV
+IYISDYTFPML---DSSIEFLNSIKDEKRSTLILDSISYNK-ISNAHANISQSLKFIQEF
+SPDYVYFIGMSCSVEHDETNKILNNELINLKNDGKCINTISIELAYDGLFLPI
+>tr|X2GC69|X2GC69_KLEPN Metallobetalactamase NDM-1 (Fragment) OS=Klebsiella pneumoniae OX=573 GN=blaNDM-1 PE=4 SV=1
+--------------------------------------METGDQ-------RFGDLVFRQ
+LAPNVWQHTSYLDMPGFGAVASNGLIVRDGGRVLVVDTAWTDDQTAQILNWIKQEIN---
+-----------------------------LPVALAVVTHAHQDKMGGMDAL------HAA
+GIATYANALSNQLAPQEGM-VAAQHSLTFAANGWVEPATAPNFGPLKVF--YPGPGHTSD
+N-------------------------------------------------ITVGIDGTDI
+AFGGCLIKDSKAKSLGNLGDADTEHYAASARAFGAAF-----------------------
+-----------------------------------------------------
