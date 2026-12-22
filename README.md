@@ -37,6 +37,13 @@ El trabajo completo, con indicaciones y explicaciones, se puede encontrar desde 
 
     ```
 
+## Flujo de trabajo
+
+Se presenta un flujo de trabajo tentativo a modo de resumen:
+
+
+![flujo](assets/images/worlfow_bioinfo.jpeg)
+
 ## Resultados
 
 A nivel de archivos, se pueden consultar los resultados más interesantes desde los siguientes directorios:
