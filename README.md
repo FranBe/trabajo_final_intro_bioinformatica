@@ -8,6 +8,7 @@ Se realiza el el trabajo final del curso 'Introducción a la bioinformática', d
 
 El trabajo completo, con indicaciones y explicaciones, se puede encontrar desde el notebook de Colab:
 
+[![Open In Colab](https://colab.research.google.com/github/FranBe/trabajo_final_intro_bioinformatica/blob/main/notebooks/trabajo_final.ipynb)
 [Colab Notebook](/notebooks/trabajo_final.ipynb)
 
 ### Estructura principal de directorios
