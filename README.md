@@ -1,7 +1,7 @@
 # Trabajo final 'Introducción a la bioinformática'
 
 
-Se realiza el el trabajo final del curso 'Introducción a la bioinformática', dictado por el grupo de [PROIMI](https://proimi.conicet.gov.ar/)(Planta Piloto de Procesos Industriales Microbiológicos) dependiente del [CONICET](https://www.conicet.gov.ar/)
+Se realiza el el trabajo final del curso 'Introducción a la bioinformática', dictado por el grupo de [PROIMI](https://proimi.conicet.gov.ar/) (Planta Piloto de Procesos Industriales Microbiológicos) dependiente del [CONICET](https://www.conicet.gov.ar/).
 
 
 ## Proyecto
@@ -58,7 +58,13 @@ Se muestran algunas imágenes resultantes a modo de ejemplo
 ### Busco
 
 ![Busco](assets/images/busco_figure.png)
+*Resultados de BUSCO*
 
+### Pyrodigal
+
+
+![Pyrodigal](assets/images/pyrodigal_graficas.png)
+*Histograma de frecuencias y boxplot pyrodigal*
 
 ### Bakta
 
